@@ -1,0 +1,10 @@
+
+---
+
+## 3. Pasos para crear y subir el repositorio a GitHub
+
+1. **Inicializa git en tu proyecto:**
+
+```bash
+cd content_proposals_app
+git init

@@ -1,0 +1,20 @@
+# Content Proposals App
+
+Aplicación web para enviar propuestas de creación de contenido a marcas locales e internacionales.
+
+## Características
+
+- Registro e inicio de sesión de usuarios.
+- Gestión de portafolio personal.
+- Listado y filtrado de marcas por categoría.
+- Envío de propuestas con mensaje personalizado.
+- Envío de emails automáticos a las marcas.
+- Historial y estado de propuestas.
+
+## Instalación
+
+1. Clona el repositorio:
+
+```bash
+git clone https://github.com/tu_usuario/content_proposals_app.git
+cd content_proposals_app
